@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Depop Website">
+    <meta name="author" content="Cadence Belcher">
+    <title>Depop</title>
+
+   <!-- Bootstrap v5.3.8 -->
+   <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   <!-- END LOADING BOOTSTRAP CSS -->
+
+   <!--Google Fonts-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
+
+<!--end Google Fonts-->
+
+   <!-- Custom styles - add your own CSS to this stylesheet -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+ 
+<!-- Modal -->
+<div class="modal fade" id="promoModal" tabindex="-1" role="dialog" aria-labelledby="promoModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="promoModalLabel">Special Offer!</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Buy any two items and get free shipping! 🎉
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Shop Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--End modal-->
+   <div class="container">
+   </div>
+      <!--Header-->
+
+<div class="row">
+<div class="col-md-12">
+
+<div class="top-bar"> 
+
+  <div class="logo-area">
+    <img src="https://cdn.brandfetch.io/idX7qTiVat/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B" class="img-fluid" style= "width:65px;" alt="Depop Logo">
+    <h1 class="depop-logo">depop</h1>
+  </div> <!--end logo-->
+
+
+  <!-- Search Form -->
+  <div class="col-md-3">
+  <form class="d-flex" role="search">
+    <input class="form-control me-2" type="search" placeholder="Search for items" aria-label="Search" value="Carhartt Jeans">
+    <button class="btn btn-dark" type="submit">Search</button>
+  </form>
+</div> <!--end form-->
+
+</div>
+</div> <!--end column header-->
+</div> <!--end row header-->
+
+<!-- Button trigger modal -->
+<div class="ps-5">
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#promoModal">
+  Show Promo
+</button>
+</div>
+<!-- End Button trigger modal -->
+
+
+<div class="row">
+  <div class="col-md-12 ps-5 pe-5">
+<h2 class="mb-3"><b>Buy for less. Pay no selling fee. Keep fashion circular.</b></h2> 
+<img src="https://nyc3.digitaloceanspaces.com/fizzy/uploads/article/top_photo/c302836b-cd2e-47b7-a20e-ae9c25b64026/depop-sellers-vintage.jpg" class="img-fluid" alt="Fashion Banner">
+  </div> <!--end banner-->
+</div>
+
+<!--Categories-->
+<ul class="nav justify-content-center categories">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="#">Women</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Kids</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Brands</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Sports</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Trending</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link sale" href="#">Sale</a>
+  </li>
+</ul>
+<!--end categories-->
+
+  <!-- carousel -->
+<div class="row justify-content-center mb-5">
+  <div class="col-md-6">
+
+<div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="https://www.depop.com/_next/image/?url=https://media-photos.depop.com/b1/40308967/3385546468_06a39c5db2fa4765b0c4aa8fcce73f3c/P0.jpg&w=3840&q=75" class="d-block w-100" alt="Item 1">
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://www.depop.com/_next/image/?url=https://media-photos.depop.com/r1/210659894/3382689105_9761327f011245f983ce64e75825908a/P0.jpg&w=3840&q=75" class="d-block w-100" alt="Item 2">
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://media-photos.depop.com/b1/31329241/2940805350_ec8d2cc974414de8a6b97fabbf786c84/P0.jpg" class="d-block w-100" alt="Item 4">
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://media-photos.depop.com/b1/31861474/3496345050_9ff4f4a42b324fdea67907fd21cbbc49/P0.jpg" class="d-block w-100" alt="Item 5">
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+  </div>
+</div><!--end carousel-->
+
+
+<!--location form-->
+<div class="row mt-4">
+  <div class="col-md-4 ps-5">
+<p><b>Location:</b></p>
+<div class="dropdown mb-5">
+  <button class= "btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"> 
+Select
+  </button>
+
+  <ul class ="dropdown-menu">
+
+  <li><a class="dropdown-item" href="#"> United States</a></li>
+  <li><a class="dropdown-item" href="#"> Germany </a></li>
+  <li><a class="dropdown-item" href="#"> Australia </a></li>
+  <li><a class="dropdown-item" href="#"> United Kingdom </a></li>
+  <li><a class="dropdown-item" href="#"> Italy </a></li>
+  <li><a class="dropdown-item" href="#"> France </a></li>
+</ul>
+</div> <!--end location form-->
+</div>
+
+</div> <!--end div container-->
+
+<!-- LOAD BOOTSTRAP JAVASCRIPT - DO NOT DELETE -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<!-- END LOADING BOOTSTRAP JAVASCRIPT -->
+   </body>   
+</html>
